@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# builds
+dist/
+build/
+.output/
+.vinxi/
+.tanstack/
+
+# env / secrets — never commit
+.env
+.env.*
+*.local
+
+# editor / os
+.DS_Store
+.vscode/
+.idea/
+*.log
